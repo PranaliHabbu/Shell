@@ -19,6 +19,7 @@
 #   Please provide your github token and rest api to the script as input
 #rtyhnnmmm,,,nnn
 #
+#364u44hi
 ################################
 
 if [ ${#@} -lt 2 ]; then
